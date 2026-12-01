@@ -92,7 +92,10 @@ const SERIE3 = [
   ['Palavras · Nebulosa', '33_palavras_nebulosa'], ['Palavras · Hiperespaço', '34_palavras_hiperespaco'],
   ['Palavras · Mar de Dados', '35_palavras_mar_de_dados'], ['Palavras · Luz de Natal', '36_palavras_luz_de_natal'],
   ['Noel Vaqueiro', '37_noel_vaqueiro'], ['Noel Sanfoneiro', '38_noel_sanfoneiro'],
-  ['Noel Jangadeiro', '39_noel_jangadeiro'], ['Noel Voador', '40_noel_voador']
+  ['Noel Jangadeiro', '39_noel_jangadeiro'], ['Noel Voador', '40_noel_voador'],
+  ['Caleidoscópio Natalino', '41_caleidoscopio_natalino'], ['Mandala das Araras', '42_mandala_das_araras'],
+  ['Medalhão do Cerrado', '43_medalhao_do_cerrado'], ['Azulejos de Natal', '44_azulejos'],
+  ['Rosetas', '45_rosetas'], ['Bichos do Cerrado', '46_bichos_do_cerrado']
 ];
 const TODOS = [
   ...CONTEUDOS.map(([letra, nome, arq]) => ({ id: letra, letra, nome, arq, base: '' })),
@@ -109,6 +112,7 @@ for (const { id, letra, nome, arq, base } of TODOS) {
   if (id === '17') main.insertAdjacentHTML('beforeend', '<h3 class="serie">Série 2</h3>');
   if (id === '33') main.insertAdjacentHTML('beforeend', '<h3 class="serie">Série 3 · Partículas e palavras</h3>');
   if (id === '37') main.insertAdjacentHTML('beforeend', '<h3 class="serie">Série 3 · Papai Noel em cordel</h3>');
+  if (id === '41') main.insertAdjacentHTML('beforeend', '<h3 class="serie">Série 4 · Cerrado em festa</h3>');
   let miniaturas = '';
   for (let cam = 1; cam <= 5; cam++) {
     const i = fotos.push({ src: `${base}imagens/${arq}_CAM${cam}.jpg`, legenda: `${nome} · Câmera ${cam}` }) - 1;
